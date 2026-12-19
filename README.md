@@ -1,0 +1,1 @@
+Remora POS auto-update feed. Published by CI; do not edit by hand.
